@@ -52,7 +52,7 @@
                                 <p>Secure, scalable software solutions designed around your business goals, workflows and growth plans.</p>
                             </div>
                             <div class="icon-items">
-                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-1.svg') }}" alt="img"></div>
+                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-1.svg') }}" alt="Custom software development icon" loading="lazy"></div>
                                 <a href="{{ route('service.software-development') }}" class="service-btn">Learn more <i class="fa-solid fa-arrow-up-right"></i></a>
                             </div>
                         </div>
@@ -64,7 +64,7 @@
                                 <p>Responsive websites and modern mobile applications that create seamless digital experiences across every device.</p>
                             </div>
                             <div class="icon-items">
-                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-2.svg') }}" alt="img"></div>
+                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-2.svg') }}" alt="Web and mobile app development icon" loading="lazy"></div>
                                 <a href="{{ route('service.web-mobile-development') }}" class="service-btn">Learn more <i class="fa-solid fa-arrow-up-right"></i></a>
                             </div>
                         </div>
@@ -76,7 +76,7 @@
                                 <p>Connect your platforms, services and business systems for reliable data flow and more efficient operations.</p>
                             </div>
                             <div class="icon-items">
-                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-3.svg') }}" alt="img"></div>
+                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-3.svg') }}" alt="API and systems integration icon" loading="lazy"></div>
                                 <a href="{{ route('service.api-system-integration') }}" class="service-btn">Learn more <i class="fa-solid fa-arrow-up-right"></i></a>
                             </div>
                         </div>
@@ -88,7 +88,7 @@
                                 <p>Use intelligent automation to simplify repetitive work, improve decisions and increase productivity.</p>
                             </div>
                             <div class="icon-items">
-                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-4.svg') }}" alt="img"></div>
+                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-4.svg') }}" alt="AI and business automation icon" loading="lazy"></div>
                                 <a href="{{ route('service.ai-automation') }}" class="service-btn">Learn more <i class="fa-solid fa-arrow-up-right"></i></a>
                             </div>
                         </div>
@@ -100,7 +100,7 @@
                                 <p>Build reliable, scalable technology infrastructure with cloud solutions, deployment workflows and performance in mind.</p>
                             </div>
                             <div class="icon-items">
-                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-5.svg') }}" alt="img"></div>
+                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-5.svg') }}" alt="Cloud, DevOps and infrastructure icon" loading="lazy"></div>
                                 <a href="{{ route('service.cloud-devops-infrastructure') }}" class="service-btn">Learn more <i class="fa-solid fa-arrow-up-right"></i></a>
                             </div>
                         </div>
@@ -112,7 +112,7 @@
                                 <p>Get practical technology guidance to modernize operations, improve efficiency and support long-term growth.</p>
                             </div>
                             <div class="icon-items">
-                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-6.svg') }}" alt="img"></div>
+                                <div class="icon"><img src="{{ asset('assets/img/home-2/service-icon-6.svg') }}" alt="Technology consulting and digital transformation icon" loading="lazy"></div>
                                 <a href="{{ route('service.technology-consulting') }}" class="service-btn">Learn more <i class="fa-solid fa-arrow-up-right"></i></a>
                             </div>
                         </div>

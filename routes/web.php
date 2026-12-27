@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ContactRequestController;
 use App\Http\Controllers\DataDeletionRequestController;
 use Illuminate\Support\Facades\Route;
 
@@ -46,6 +47,10 @@ Route::get('/our-works', function () {
 Route::get('/contact', function () {
     return view('pages.contact');
 })->name('contact');
+
+Route::post('/contact/request', [ContactRequestController::class, 'store'])
+    ->middleware('throttle:5,10')
+    ->name('contact.submit');
 
 Route::get('/privacy-policy', function () {
     return view('pages.privacy-policy');

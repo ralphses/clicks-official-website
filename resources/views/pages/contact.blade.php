@@ -39,18 +39,26 @@
                         </div>
                     </div>
 
-                    <div class="clicks-contact-form-card wow fadeInUp" data-wow-delay=".4s">
+                    <div class="clicks-contact-form-card wow fadeInUp" data-wow-delay=".4s" id="contact-form">
                         <h3>How Can We Help?</h3>
-                        <form action="#" method="get" class="clicks-contact-form" aria-label="Contact enquiry form">
+                        @if (request()->query('submitted'))
+                            <div class="clicks-legal-callouts" role="status"><div><h3>Enquiry received</h3><p>Thank you. Your message has been sent to Clicks Technology Limited. We will respond using the contact details you provided.</p></div></div>
+                        @endif
+                        @if ($errors->any())
+                            <div class="clicks-legal-callouts" role="alert"><div><h3>Please review your enquiry</h3><ul>@foreach ($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div></div>
+                        @endif
+                        <form action="{{ route('contact.submit') }}" method="post" class="clicks-contact-form" aria-label="Contact enquiry form">
+                            @csrf
+                            <input type="text" name="website" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true">
                             <div class="clicks-form-grid">
-                                <div class="clicks-form-field"><label for="full-name">Full Name</label><input id="full-name" name="full_name" type="text" placeholder="Your full name" autocomplete="name" required></div>
-                                <div class="clicks-form-field"><label for="organization">Business or Organization</label><input id="organization" name="organization" type="text" placeholder="Your organization" autocomplete="organization"></div>
-                                <div class="clicks-form-field"><label for="official-email">Official Email Address</label><input id="official-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required></div>
-                                <div class="clicks-form-field"><label for="phone-number">Phone Number</label><input id="phone-number" name="phone" type="tel" placeholder="+234 ..." autocomplete="tel"></div>
-                                <div class="clicks-form-field clicks-form-field-full"><label for="service-required">Service Required</label><select id="service-required" name="service"><option value="">Select a service</option><option>Custom Software Development</option><option>Web &amp; Mobile App Development</option><option>API &amp; Systems Integration</option><option>AI &amp; Business Automation</option><option>Cloud, DevOps &amp; Infrastructure</option><option>Technology Consulting &amp; Digital Transformation</option><option>General Enquiry</option></select></div>
-                                <div class="clicks-form-field clicks-form-field-full"><label for="project-details">Project Details</label><textarea id="project-details" name="message" rows="5" placeholder="Tell us about your goals, challenge or project idea" required></textarea></div>
+                                <div class="clicks-form-field"><label for="full-name">Full Name</label><input id="full-name" name="full_name" type="text" value="{{ old('full_name') }}" placeholder="Your full name" autocomplete="name" required></div>
+                                <div class="clicks-form-field"><label for="organization">Business or Organization</label><input id="organization" name="organization" type="text" value="{{ old('organization') }}" placeholder="Your organization" autocomplete="organization"></div>
+                                <div class="clicks-form-field"><label for="official-email">Official Email Address</label><input id="official-email" name="email" type="email" value="{{ old('email') }}" placeholder="you@company.com" autocomplete="email" required></div>
+                                <div class="clicks-form-field"><label for="phone-number">Phone Number</label><input id="phone-number" name="phone" type="tel" value="{{ old('phone') }}" placeholder="+234 ..." autocomplete="tel"></div>
+                                <div class="clicks-form-field clicks-form-field-full"><label for="service-required">Service Required</label><select id="service-required" name="service" required><option value="">Select a service</option><option {{ old('service') === 'Custom Software Development' ? 'selected' : '' }}>Custom Software Development</option><option {{ old('service') === 'Web & Mobile App Development' ? 'selected' : '' }}>Web &amp; Mobile App Development</option><option {{ old('service') === 'API & Systems Integration' ? 'selected' : '' }}>API &amp; Systems Integration</option><option {{ old('service') === 'AI & Business Automation' ? 'selected' : '' }}>AI &amp; Business Automation</option><option {{ old('service') === 'Cloud, DevOps & Infrastructure' ? 'selected' : '' }}>Cloud, DevOps &amp; Infrastructure</option><option {{ old('service') === 'Technology Consulting & Digital Transformation' ? 'selected' : '' }}>Technology Consulting &amp; Digital Transformation</option><option {{ old('service') === 'General Enquiry' ? 'selected' : '' }}>General Enquiry</option></select></div>
+                                <div class="clicks-form-field clicks-form-field-full"><label for="project-details">Project Details</label><textarea id="project-details" name="message" rows="5" placeholder="Tell us about your goals, challenge or project idea" required>{{ old('message') }}</textarea></div>
                             </div>
-                            <label class="clicks-consent"><input type="checkbox" name="privacy_consent" required><span>I agree that Clicks Technology Limited may use the information provided to respond to my enquiry. <a href="{{ route('privacy-policy') }}">Privacy Policy</a></span></label>
+                            <label class="clicks-consent"><input type="checkbox" name="privacy_consent" value="1" required {{ old('privacy_consent') ? 'checked' : '' }}><span>I agree that Clicks Technology Limited may use the information provided to respond to my enquiry. <a href="{{ route('privacy-policy') }}">Privacy Policy</a></span></label>
                             <button class="theme-btn-main style-2" type="submit"><span class="theme-btn-arrow-left"><i class="fa-solid fa-arrow-up-right"></i></span><span class="theme-btn">Send Enquiry</span><span class="theme-btn-arrow-right"><i class="fa-solid fa-arrow-up-right"></i></span></button>
                         </form>
                     </div>

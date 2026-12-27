@@ -9,10 +9,10 @@
                                             <img src="{{ asset('assets/img/home-2/hero-slider-1.jpg') }}" alt="Software engineer working in a modern development environment">
                                         </div>
                                         <div class="hero-shape">
-                                            <img src="{{ asset('assets/img/home-2/hero-shape1.png') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/hero-shape1.png') }}" alt="" aria-hidden="true">
                                         </div>
                                         <div class="hero-shape2">
-                                            <img src="{{ asset('assets/img/home-2/hero-shape2.png') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/hero-shape2.png') }}" alt="" aria-hidden="true">
                                         </div>
                                         <div class="container">
                                             <div class="hero-content">
@@ -49,10 +49,10 @@
                                             <img src="{{ asset('assets/img/home-2/hero-slider-2.jpg') }}" alt="Modern business professionals collaborating with digital technology">
                                         </div>
                                         <div class="hero-shape">
-                                            <img src="{{ asset('assets/img/home-2/hero-shape1.png') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/hero-shape1.png') }}" alt="" aria-hidden="true">
                                         </div>
                                         <div class="hero-shape2">
-                                            <img src="{{ asset('assets/img/home-2/hero-shape2.png') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/hero-shape2.png') }}" alt="" aria-hidden="true">
                                         </div>
                                         <div class="container">
                                             <div class="hero-content">
@@ -89,10 +89,10 @@
                                             <img src="{{ asset('assets/img/home-2/hero-slider-3.jpg') }}" alt="Futuristic technology laboratory and advanced digital infrastructure">
                                         </div>
                                         <div class="hero-shape">
-                                            <img src="{{ asset('assets/img/home-2/hero-shape1.png') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/hero-shape1.png') }}" alt="" aria-hidden="true">
                                         </div>
                                         <div class="hero-shape2">
-                                            <img src="{{ asset('assets/img/home-2/hero-shape2.png') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/hero-shape2.png') }}" alt="" aria-hidden="true">
                                         </div>
                                         <div class="container">
                                             <div class="hero-content">

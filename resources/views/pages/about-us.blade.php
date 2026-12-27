@@ -80,15 +80,15 @@
                         <div class="col-lg-7">
                             <div class="feature-box-items">
                                 <div class="box wow fadeInRight" data-wow-delay=".3s">
-                                    <div class="icon"><img src="{{ asset('assets/img/inner-page/icon/01.svg') }}" alt=""></div>
+                                    <div class="icon"><img src="{{ asset('assets/img/inner-page/icon/01.svg') }}" alt="Purpose icon" aria-hidden="true"></div>
                                     <div class="content"><h3>Our Purpose</h3><p>To simplify complexity and create meaningful opportunities through technology that improves businesses, institutions and everyday lives.</p></div>
                                 </div>
                                 <div class="box wow fadeInRight" data-wow-delay=".5s">
-                                    <div class="icon"><img src="{{ asset('assets/img/inner-page/icon/02.svg') }}" alt=""></div>
+                                    <div class="icon"><img src="{{ asset('assets/img/inner-page/icon/02.svg') }}" alt="Vision icon" aria-hidden="true"></div>
                                     <div class="content"><h3>Our Vision</h3><p>To become a trusted global technology partner, shaping a smarter, more connected and digitally empowered future.</p></div>
                                 </div>
                                 <div class="box mb-0 wow fadeInRight" data-wow-delay=".5s">
-                                    <div class="icon"><img src="{{ asset('assets/img/inner-page/icon/03.svg') }}" alt=""></div>
+                                    <div class="icon"><img src="{{ asset('assets/img/inner-page/icon/03.svg') }}" alt="Mission icon" aria-hidden="true"></div>
                                     <div class="content"><h3>Our Mission</h3><p>To design and deliver innovative, reliable and accessible digital solutions that address real-world challenges and drive sustainable growth.</p></div>
                                 </div>
                             </div>

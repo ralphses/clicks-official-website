@@ -89,7 +89,7 @@
                                         @endif
                                         <article class="project-box-items-2 wow fadeInUp" data-wow-delay=".{{ $loop->iteration + 2 }}s">
                                             <div class="thumb">
-                                                <img src="{{ asset($project['image']) }}" alt="{{ $project['alt'] }}">
+                                                <img src="{{ asset($project['image']) }}" alt="{{ $project['alt'] }}" loading="lazy" width="615" height="417">
                                                 <img src="{{ asset($project['image']) }}" alt="">
                                                 @if ($project['url'])
                                                     <span class="arrow-icon" aria-hidden="true"><i class="fa-solid fa-arrow-up-right"></i></span>

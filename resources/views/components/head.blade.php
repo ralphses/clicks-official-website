@@ -10,9 +10,14 @@
 
 @php
     $siteUrl = rtrim(config('app.url'), '/');
-    $canonicalUrl = $canonical ?: url()->current();
+    $requestPath = '/' . ltrim(request()->getPathInfo(), '/');
+    $requestPath = $requestPath === '/' ? '/' : rtrim($requestPath, '/');
+    $canonicalUrl = $canonical ?: ($requestPath === '/' ? $siteUrl : $siteUrl . $requestPath);
     $socialImage = $ogImage ?: asset('assets/img/logo/clicks-primary.png');
     $organizationId = $siteUrl . '/#organization';
+    $websiteId = $siteUrl . '/#website';
+    $pageName = trim((string) preg_replace('/\s+\|.*$/', '', $title));
+    $routeName = request()->route()?->getName();
     $organization = [
         '@type' => 'Organization',
         '@id' => $organizationId,
@@ -25,6 +30,17 @@
             'propertyID' => 'RC Number',
             'value' => '9362544',
         ],
+        'sameAs' => [
+            'https://www.facebook.com/clickstechnologylimited',
+        ],
+        'contactPoint' => [
+            '@type' => 'ContactPoint',
+            'contactType' => 'business enquiries',
+            'email' => 'hello@clickstechnology.com',
+            'telephone' => '+2347035002025',
+            'areaServed' => 'NG',
+            'availableLanguage' => 'English',
+        ],
         'address' => [
             '@type' => 'PostalAddress',
             'streetAddress' => '31, Duchess Lane, Crown Estate, Off Lekki-Epe Expressway, Ajah',
@@ -33,30 +49,76 @@
             'addressCountry' => 'NG',
         ],
     ];
-    $structuredData = [
+    $breadcrumbItems = [
         [
-            '@context' => 'https://schema.org',
+            '@type' => 'ListItem',
+            'position' => 1,
+            'name' => 'Home',
+            'item' => $siteUrl . '/',
+        ],
+    ];
+
+    if ($routeName && str_starts_with($routeName, 'service.')) {
+        $breadcrumbItems[] = [
+            '@type' => 'ListItem',
+            'position' => count($breadcrumbItems) + 1,
+            'name' => 'Services',
+            'item' => $siteUrl . '/services',
+        ];
+    }
+
+    if (!$homepage) {
+        $breadcrumbItems[] = [
+            '@type' => 'ListItem',
+            'position' => count($breadcrumbItems) + 1,
+            'name' => $pageName,
+            'item' => $canonicalUrl,
+        ];
+    }
+
+    $structuredGraph = [
+        [
             ...$organization,
         ],
         [
-            '@context' => 'https://schema.org',
             '@type' => 'WebSite',
-            '@id' => $siteUrl . '/#website',
+            '@id' => $websiteId,
             'name' => 'Clicks Technology Limited',
             'url' => $siteUrl,
             'publisher' => ['@id' => $organizationId],
         ],
         [
-            '@context' => 'https://schema.org',
             '@type' => 'WebPage',
             '@id' => $canonicalUrl . '#webpage',
-            'name' => $title,
+            'name' => $pageName,
             'description' => $description,
             'url' => $canonicalUrl,
-            'isPartOf' => ['@id' => $siteUrl . '/#website'],
+            'isPartOf' => ['@id' => $websiteId],
             'about' => ['@id' => $organizationId],
+            'breadcrumb' => ['@id' => $canonicalUrl . '#breadcrumb'],
+        ],
+        [
+            '@type' => 'BreadcrumbList',
+            '@id' => $canonicalUrl . '#breadcrumb',
+            'itemListElement' => $breadcrumbItems,
         ],
     ];
+
+    if ($routeName && str_starts_with($routeName, 'service.')) {
+        $structuredGraph[] = [
+            '@type' => 'Service',
+            '@id' => $canonicalUrl . '#service',
+            'name' => $pageName,
+            'serviceType' => $pageName,
+            'description' => $description,
+            'url' => $canonicalUrl,
+            'provider' => ['@id' => $organizationId],
+            'areaServed' => [
+                '@type' => 'Country',
+                'name' => 'Nigeria',
+            ],
+        ];
+    }
 @endphp
 
 <head>
@@ -72,7 +134,7 @@
     <!-- ======== Page title ============ -->
     <title>{{ $title }}</title>
     <link rel="canonical" href="{{ $canonicalUrl }}">
-    <meta property="og:type" content="{{ $homepage ? 'website' : 'article' }}">
+    <meta property="og:type" content="website">
     <meta property="og:site_name" content="Clicks Technology Limited">
     <meta property="og:locale" content="en_NG">
     <meta property="og:title" content="{{ $title }}">
@@ -80,12 +142,15 @@
     <meta property="og:url" content="{{ $canonicalUrl }}">
     <meta property="og:image" content="{{ $socialImage }}">
     <meta property="og:image:alt" content="Clicks Technology Limited logo">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1697">
+    <meta property="og:image:height" content="621">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ $title }}">
     <meta name="twitter:description" content="{{ $description }}">
     <meta name="twitter:image" content="{{ $socialImage }}">
     <meta name="twitter:image:alt" content="Clicks Technology Limited logo">
-    <script type="application/ld+json">@json($structuredData, JSON_UNESCAPED_SLASHES)</script>
+    <script type="application/ld+json">@json(['@context' => 'https://schema.org', '@graph' => $structuredGraph], JSON_UNESCAPED_SLASHES)</script>
     <!--<< Clicks favicon and app icons >>-->
     <link rel="icon" type="image/x-icon" href="{{ asset('assets/img/favicon/favicon.ico') }}">
     <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('assets/img/favicon/icon-16.png') }}">

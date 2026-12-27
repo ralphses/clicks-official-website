@@ -95,19 +95,19 @@
                             <div class="contact-details">
                                 <span class="sub-info">Phone</span>
                                 <p>
-                                    <a href="tel:+18005550123">+1 (800) 555-0123</a>
+                                    <a href="tel:+2347035002025">+234 703 500 2025</a>
                                 </p>
                             </div>
                             <div class="contact-details">
                                 <span class="sub-info">Email</span>
                                 <p>
-                                    <a href="{{ route('contact') }}">[Official Company Email]</a>
+                                    <a href="mailto:hello@clickstechnology.com">hello@clickstechnology.com</a>
                                 </p>
                             </div>
                             <div class="contact-details">
                                 <span class="sub-info">Location</span>
                                 <p>
-                                    374 William S Canning Blvd USA
+                                    31, Duchess Lane, Crown Estate, Off Lekki-Epe Expressway, Ajah, Lagos State, Nigeria
                                 </p>
                             </div>
                         </div>
@@ -116,10 +116,7 @@
                                 Follow us:
                             </span>
                             <div class="social-icon d-flex align-items-center">
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-vimeo-v"></i></a>
-                                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                                <a href="https://www.facebook.com/clickstechnologylimited" target="_blank" rel="noopener noreferrer" aria-label="Clicks Technology Limited on Facebook"><i class="fab fa-facebook-f"></i></a>
                             </div>
                         </div>
                     </div>

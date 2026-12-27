@@ -16,9 +16,7 @@
                                                 Building innovative, secure and scalable digital solutions that empower businesses and transform lives.
                                             </p>
                                             <div class="social-icon d-flex align-items-center">
-                                                <a href="#" aria-label="Clicks Technology Limited on Facebook"><i class="fab fa-facebook-f"></i></a>
-                                                <a href="#" aria-label="Clicks Technology Limited on Instagram"><i class="fab fa-instagram"></i></a>
-                                                <a href="#" aria-label="Clicks Technology Limited on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                                <a href="https://www.facebook.com/clickstechnologylimited" target="_blank" rel="noopener noreferrer" aria-label="Clicks Technology Limited on Facebook"><i class="fab fa-facebook-f"></i></a>
                                             </div>
                                         </div>
                                     </div>

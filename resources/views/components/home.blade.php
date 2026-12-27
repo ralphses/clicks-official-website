@@ -18,14 +18,14 @@
                             <div class="row">
                                 <div class="col-xl-5 col-lg-6">
                                     <div class="about-image wow fadeInUp" data-wow-delay=".3s">
-                                        <img src="{{ asset('assets/img/home-2/about-image.jpg') }}" alt="img">
+                                        <img src="{{ asset('assets/img/home-2/about-image.jpg') }}" alt="Clicks Technology Limited team building digital solutions">
                                     </div>
                                 </div>
                                 <div class="col-xl-7 col-lg-6 wow fadeInUp" data-wow-delay=".5s">
                                     <div class="about-content">
                                         <div class="icon-items">
                                             <div class="icon">
-                                                <img src="{{ asset('assets/img/home-2/about-icon-1.svg') }}" alt="img">
+                                                <img src="{{ asset('assets/img/home-2/about-icon-1.svg') }}" alt="" aria-hidden="true">
                                             </div>
                                             <h3>
                                                 Built for Impact
@@ -81,7 +81,7 @@
                                     </div>
                                     <div class="icon-items">
                                         <div class="icon">
-                                            <img src="{{ asset('assets/img/home-2/service-icon-1.svg') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/service-icon-1.svg') }}" alt="Custom software development icon" loading="lazy">
                                         </div>
                                         <a href="{{ route('service.software-development') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
@@ -101,7 +101,7 @@
                                     </div>
                                     <div class="icon-items">
                                         <div class="icon">
-                                            <img src="{{ asset('assets/img/home-2/service-icon-2.svg') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/service-icon-2.svg') }}" alt="Web and mobile app development icon" loading="lazy">
                                         </div>
                                         <a href="{{ route('service.web-mobile-development') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
@@ -121,7 +121,7 @@
                                     </div>
                                     <div class="icon-items">
                                         <div class="icon">
-                                            <img src="{{ asset('assets/img/home-2/service-icon-3.svg') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/service-icon-3.svg') }}" alt="API and systems integration icon" loading="lazy">
                                         </div>
                                         <a href="{{ route('service.api-system-integration') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
@@ -141,7 +141,7 @@
                                     </div>
                                     <div class="icon-items">
                                         <div class="icon">
-                                            <img src="{{ asset('assets/img/home-2/service-icon-4.svg') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/service-icon-4.svg') }}" alt="AI and business automation icon" loading="lazy">
                                         </div>
                                         <a href="{{ route('service.ai-automation') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
@@ -161,7 +161,7 @@
                                     </div>
                                     <div class="icon-items">
                                         <div class="icon">
-                                            <img src="{{ asset('assets/img/home-2/service-icon-5.svg') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/service-icon-5.svg') }}" alt="Cloud, DevOps and infrastructure icon" loading="lazy">
                                         </div>
                                         <a href="{{ route('service.cloud-devops-infrastructure') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
@@ -181,7 +181,7 @@
                                     </div>
                                     <div class="icon-items">
                                         <div class="icon">
-                                            <img src="{{ asset('assets/img/home-2/service-icon-6.svg') }}" alt="img">
+                                            <img src="{{ asset('assets/img/home-2/service-icon-6.svg') }}" alt="Technology consulting and digital transformation icon" loading="lazy">
                                         </div>
                                         <a href="{{ route('service.technology-consulting') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
@@ -424,7 +424,7 @@
                         <img src="{{ asset('assets/img/home-2/testi-light.png') }}" alt="Clicks client testimonial placeholder">
                     </div>
                     <div class="light-shape2">
-                        <img src="{{ asset('assets/img/home-2/testi-light2.png') }}" alt="img">
+                        <img src="{{ asset('assets/img/home-2/testi-light2.png') }}" alt="" aria-hidden="true" loading="lazy">
                     </div>
                     <div class="container">
                         <div class="section-title style-2 text-center">
