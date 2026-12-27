@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Http\Requests\DataDeletionRequest;
 use Illuminate\Http\RedirectResponse;
+use Illuminate\Mail\Message;
 use Illuminate\Support\Facades\Mail;
 
 class DataDeletionRequestController extends Controller
@@ -20,7 +21,7 @@ class DataDeletionRequestController extends Controller
             .'Product or platform: '.($validated['platform'] ?? 'Not provided')."\n"
             .'Data requested for deletion: '.$validated['data_requested']."\n\n"
             .'Request details:\n'.$validated['details'],
-            function ($message) use ($validated): void {
+            function (Message $message) use ($validated): void {
                 $message
                     ->to('hello@clickstechnology.com')
                     ->subject('Personal Data Deletion Request')

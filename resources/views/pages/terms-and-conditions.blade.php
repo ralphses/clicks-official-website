@@ -12,7 +12,7 @@
                     <h1>Terms &amp; <br> Conditions</h1>
                     <p>The terms governing access to and use of the Clicks Technology Limited website, published information and related online services.</p>
                     <div class="clicks-legal-meta"><span><strong>Effective Date:</strong> January 12, 2026</span><span><strong>Last Updated:</strong> December 27, 2026</span></div>
-                    <div class="clicks-legal-sibling-links"><a href="{{ route('privacy-policy') }}">Read our Privacy Policy <i class="fa-solid fa-arrow-up-right"></i></a></div>
+                    <div class="clicks-legal-sibling-links"><a href="{{ route('privacy-policy') }}">Read our Privacy Policy <i class="fa-solid fa-arrow-up-right"></i></a><a href="{{ route('cookie-policy') }}">Read our Cookie Policy <i class="fa-solid fa-arrow-up-right"></i></a><a href="{{ route('data-deletion') }}">Request Data Deletion <i class="fa-solid fa-arrow-up-right"></i></a></div>
                 </div>
             </div>
         </section>

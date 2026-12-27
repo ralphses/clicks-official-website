@@ -11790,6 +11790,9 @@ span {
   color: var(--white);
 }
 .clicks-legal-sibling-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
   position: relative;
   z-index: 1;
   margin-top: 22px;
