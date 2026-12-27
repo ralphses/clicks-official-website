@@ -66,19 +66,13 @@
                                     Technology That Moves <br> Business Forward.
                                 </h2>
                             </div>
-                            <a class="theme-btn-main style-2" href="{{ route('services') }}">
-                                <span class="theme-btn-arrow-left"> <i class="fa-solid fa-arrow-up-right"></i> </span>
-                                <span class="theme-btn">All Services</span>
-                                <span class="theme-btn-arrow-right"> <i class="fa-solid fa-arrow-up-right"></i>
-                                </span>
-                            </a>
                         </div>
                         <div class="row">
                             <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
                                 <div class="service-card-items-two">
                                     <div class="content">
                                         <h3 class="title">
-                                            <a href="{{ route('services') }}#software-development">Custom Software Development</a>
+                                            <a href="{{ route('service.software-development') }}">Custom Software Development</a>
                                         </h3>
                                         <p>
                                             Secure, scalable software solutions designed around your business goals,
@@ -89,7 +83,7 @@
                                         <div class="icon">
                                             <img src="{{ asset('assets/img/home-2/service-icon-1.svg') }}" alt="img">
                                         </div>
-                                        <a href="{{ route('services') }}#software-development" class="service-btn">Learn more <i
+                                        <a href="{{ route('service.software-development') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
                                     </div>
                                 </div>
@@ -98,7 +92,7 @@
                                 <div class="service-card-items-two active">
                                     <div class="content">
                                         <h3 class="title">
-                                            <a href="{{ route('services') }}#web-mobile-development">Web &amp; Mobile App Development</a>
+                                            <a href="{{ route('service.web-mobile-development') }}">Web &amp; Mobile App Development</a>
                                         </h3>
                                         <p>
                                             Responsive websites and modern mobile applications that create seamless
@@ -109,7 +103,7 @@
                                         <div class="icon">
                                             <img src="{{ asset('assets/img/home-2/service-icon-2.svg') }}" alt="img">
                                         </div>
-                                        <a href="{{ route('services') }}#web-mobile-development" class="service-btn">Learn more <i
+                                        <a href="{{ route('service.web-mobile-development') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
                                     </div>
                                 </div>
@@ -118,7 +112,7 @@
                                 <div class="service-card-items-two">
                                     <div class="content">
                                         <h3 class="title">
-                                            <a href="{{ route('services') }}#api-system-integration">API &amp; Systems Integration</a>
+                                            <a href="{{ route('service.api-system-integration') }}">API &amp; Systems Integration</a>
                                         </h3>
                                         <p>
                                             Connect your platforms, services and business systems for reliable data flow
@@ -129,7 +123,7 @@
                                         <div class="icon">
                                             <img src="{{ asset('assets/img/home-2/service-icon-3.svg') }}" alt="img">
                                         </div>
-                                        <a href="{{ route('services') }}#api-system-integration" class="service-btn">Learn more <i
+                                        <a href="{{ route('service.api-system-integration') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
                                     </div>
                                 </div>
@@ -138,7 +132,7 @@
                                 <div class="service-card-items-two">
                                     <div class="content">
                                         <h3 class="title">
-                                            <a href="{{ route('services') }}#ai-automation">AI &amp; Business Automation</a>
+                                            <a href="{{ route('service.ai-automation') }}">AI &amp; Business Automation</a>
                                         </h3>
                                         <p>
                                             Use intelligent automation to simplify repetitive work, improve decisions and
@@ -149,7 +143,7 @@
                                         <div class="icon">
                                             <img src="{{ asset('assets/img/home-2/service-icon-4.svg') }}" alt="img">
                                         </div>
-                                        <a href="{{ route('services') }}#ai-automation" class="service-btn">Learn more <i
+                                        <a href="{{ route('service.ai-automation') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
                                     </div>
                                 </div>
@@ -158,7 +152,7 @@
                                 <div class="service-card-items-two">
                                     <div class="content">
                                         <h3 class="title">
-                                            <a href="{{ route('services') }}#cloud-devops-infrastructure">Cloud, DevOps &amp; Infrastructure</a>
+                                            <a href="{{ route('service.cloud-devops-infrastructure') }}">Cloud, DevOps &amp; Infrastructure</a>
                                         </h3>
                                         <p>
                                             Build reliable, scalable technology infrastructure with cloud solutions,
@@ -169,7 +163,7 @@
                                         <div class="icon">
                                             <img src="{{ asset('assets/img/home-2/service-icon-5.svg') }}" alt="img">
                                         </div>
-                                        <a href="{{ route('services') }}#cloud-devops-infrastructure" class="service-btn">Learn more <i
+                                        <a href="{{ route('service.cloud-devops-infrastructure') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
                                     </div>
                                 </div>
@@ -178,7 +172,7 @@
                                 <div class="service-card-items-two">
                                     <div class="content">
                                         <h3 class="title">
-                                            <a href="{{ route('services') }}#technology-consulting">Technology Consulting &amp; Digital Transformation</a>
+                                            <a href="{{ route('service.technology-consulting') }}">Technology Consulting &amp; Digital Transformation</a>
                                         </h3>
                                         <p>
                                             Get practical technology guidance to modernize operations, improve efficiency
@@ -189,7 +183,7 @@
                                         <div class="icon">
                                             <img src="{{ asset('assets/img/home-2/service-icon-6.svg') }}" alt="img">
                                         </div>
-                                        <a href="{{ route('services') }}#technology-consulting" class="service-btn">Learn more <i
+                                        <a href="{{ route('service.technology-consulting') }}" class="service-btn">Learn more <i
                                                 class="fa-solid fa-arrow-up-right"></i></a>
                                     </div>
                                 </div>

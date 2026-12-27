@@ -95,11 +95,11 @@
                                             </li>
                                             <li>
                                                 <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                                                <span>[Official Company Email]</span>
+                                                <a href="mailto:hello@clickstechnology.com">hello@clickstechnology.com</a>
                                             </li>
                                             <li>
                                                 <i class="fa-solid fa-phone" aria-hidden="true"></i>
-                                                <span>[Official Phone Number]</span>
+                                                <a href="tel:+2347035002025">+234 703 500 2025</a>
                                             </li>
                                         </ul>
                                     </div>
