@@ -35,6 +35,7 @@
                         <div class="clicks-contact-details">
                             <div class="clicks-contact-detail"><span class="clicks-contact-icon"><i class="fa-regular fa-envelope"></i></span><div><span>Email</span><a href="mailto:hello@clickstechnology.com">hello@clickstechnology.com</a></div></div>
                             <div class="clicks-contact-detail"><span class="clicks-contact-icon"><i class="fa-regular fa-phone"></i></span><div><span>Phone</span><a href="tel:+2347035002025">+234 703 500 2025</a></div></div>
+                            <div class="clicks-contact-detail"><span class="clicks-contact-icon"><i class="fa-brands fa-whatsapp"></i></span><div><span>WhatsApp</span><a href="https://wa.me/2347035002025" target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a></div></div>
                             <div class="clicks-contact-detail"><span class="clicks-contact-icon"><i class="fa-solid fa-location-dot"></i></span><div><span>Location</span><strong>Ajah, Lagos State, Nigeria</strong></div></div>
                         </div>
                     </div>
