@@ -77,6 +77,11 @@
             'delay' => '.7s',
         ],
     ];
+    $faqs = [
+        ['question' => 'What is custom software development?', 'answer' => 'Custom software development creates a digital system around your organization’s specific workflows, users, goals and operational requirements instead of forcing your business into a generic tool.'],
+        ['question' => 'Can Clicks modernize an existing business system?', 'answer' => 'Yes. We can review existing software, identify improvement opportunities and plan modernization work that improves usability, performance, maintainability and scalability.'],
+        ['question' => 'What types of organizations can use custom software?', 'answer' => 'Clicks can design custom software for businesses, institutions and professional teams that need better workflows, customer portals, reporting, automation or operational coordination.'],
+    ];
 @endphp
 
 <x-app-layout
@@ -94,6 +99,7 @@
         section-description="We turn ideas, processes and operational challenges into reliable software that helps your organization work smarter and serve its customers better."
         :capabilities="$capabilities"
         :industries="$industries"
+        :faqs="$faqs"
         cta-eyebrow="READY TO BUILD YOUR SYSTEM?"
         cta-title="Let’s Turn Your Business Challenge Into Software."
         cta-description="Talk to Clicks Technology Limited about a secure, scalable software solution designed around your goals."

@@ -77,6 +77,11 @@
             'delay' => '.7s',
         ],
     ];
+    $faqs = [
+        ['question' => 'What is API and systems integration?', 'answer' => 'API and systems integration connects the platforms, applications and services your organization uses so information can move reliably between them and teams can work with better data.'],
+        ['question' => 'Can Clicks integrate existing platforms?', 'answer' => 'Yes. We work with existing business systems and can plan practical integrations that improve data flow, reduce manual handoffs and support more efficient operations.'],
+        ['question' => 'Can integrations include payments or external services?', 'answer' => 'Where appropriate, integrations can connect payment services, customer platforms, inventory systems, reporting tools and other approved external services according to the project requirements.'],
+    ];
 @endphp
 
 <x-app-layout
@@ -94,6 +99,7 @@
         section-description="We connect the tools your organization depends on, creating reliable data flow and more efficient processes across your digital environment."
         :capabilities="$capabilities"
         :industries="$industries"
+        :faqs="$faqs"
         cta-eyebrow="READY TO CONNECT YOUR SYSTEMS?"
         cta-title="Let’s Build a More Connected Business."
         cta-description="Talk to Clicks Technology Limited about integrating the systems that power your organization."

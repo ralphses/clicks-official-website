@@ -77,6 +77,11 @@
             'delay' => '.7s',
         ],
     ];
+    $faqs = [
+        ['question' => 'What do cloud and infrastructure services include?', 'answer' => 'They can include cloud strategy, infrastructure design, migration planning, deployment workflows, monitoring, performance improvement, reliability and operational support.'],
+        ['question' => 'Can Clicks help improve our deployment process?', 'answer' => 'Yes. We can help organizations establish clearer build, testing and deployment workflows that support more repeatable software delivery and easier operational management.'],
+        ['question' => 'Is cloud infrastructure suitable for growing businesses?', 'answer' => 'Cloud environments can provide flexible capacity and operational options for growing organizations when they are designed with appropriate security, performance, cost and reliability considerations.'],
+    ];
 @endphp
 
 <x-app-layout
@@ -94,6 +99,7 @@
         section-description="We help organizations build, deploy and manage technology environments that are reliable, scalable and ready for what comes next."
         :capabilities="$capabilities"
         :industries="$industries"
+        :faqs="$faqs"
         cta-eyebrow="READY TO BUILD ON A STRONGER FOUNDATION?"
         cta-title="Let’s Prepare Your Technology for What’s Next."
         cta-description="Talk to Clicks Technology Limited about cloud, DevOps and infrastructure solutions built around your performance and growth goals."

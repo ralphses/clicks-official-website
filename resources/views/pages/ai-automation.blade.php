@@ -77,6 +77,11 @@
             'delay' => '.7s',
         ],
     ];
+    $faqs = [
+        ['question' => 'What can AI and business automation help with?', 'answer' => 'Automation can simplify repetitive workflows, approvals, document handling, customer requests, reporting and other operational processes that consume time or create avoidable manual work.'],
+        ['question' => 'Does AI automation replace our team?', 'answer' => 'The right automation should support people by reducing repetitive work, improving access to information and helping teams focus on decisions and activities that create greater value.'],
+        ['question' => 'Can automation work with our existing systems?', 'answer' => 'Yes. Automation can often be connected to existing applications and workflows through APIs, integrations and carefully designed process improvements.'],
+    ];
 @endphp
 
 <x-app-layout
@@ -94,6 +99,7 @@
         section-description="We design practical automation solutions that help teams save time, reduce errors and focus on the work that creates the greatest value."
         :capabilities="$capabilities"
         :industries="$industries"
+        :faqs="$faqs"
         cta-eyebrow="READY TO AUTOMATE WHAT MATTERS?"
         cta-title="Let’s Make Your Business Work Smarter."
         cta-description="Talk to Clicks Technology Limited about practical AI and automation solutions designed around your business goals."

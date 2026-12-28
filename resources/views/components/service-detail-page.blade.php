@@ -8,6 +8,7 @@
     'sectionDescription',
     'capabilities',
     'industries',
+    'faqs',
     'ctaEyebrow',
     'ctaTitle',
     'ctaDescription',
@@ -77,6 +78,52 @@
             </div>
         </div>
     </section>
+
+    @if ($faqs)
+        @php
+            $faqEntities = array_map(
+                fn (array $faq): array => [
+                    '@type' => 'Question',
+                    'name' => $faq['question'],
+                    'acceptedAnswer' => [
+                        '@type' => 'Answer',
+                        'text' => $faq['answer'],
+                    ],
+                ],
+                $faqs,
+            );
+        @endphp
+
+        <section class="faq-section fix section-padding" aria-labelledby="service-faq-title">
+            <div class="container">
+                <div class="section-title-area text-center">
+                    <div class="section-title style-2">
+                        <div class="tz-sub-tilte tz-sub-anim tx-subTitle"><span class="sub-title">COMMON QUESTIONS</span></div>
+                        <h2 class="tx-title sec_title tz-itm-title tz-itm-anim" id="service-faq-title">Questions About {{ $title }}.</h2>
+                        <p>Find practical answers about how Clicks Technology Limited approaches {{ strtolower($title) }} projects.</p>
+                    </div>
+                </div>
+                <div class="faq-items-1">
+                    <ul class="accordion-box">
+                        @foreach ($faqs as $faq)
+                            <li class="accordion block {{ $loop->first ? 'active-block' : 'wow fadeInUp' }}" @if (! $loop->first) data-wow-delay=".{{ $loop->iteration * 2 }}s" @endif>
+                                <div class="acc-btn {{ $loop->first ? 'active' : '' }}">
+                                    <div class="number">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}.</div>
+                                    {{ $faq['question'] }}
+                                    <div class="icon fa-regular fa-plus"></div>
+                                </div>
+                                <div class="acc-content {{ $loop->first ? 'current' : '' }}">
+                                    <div class="content"><div class="text">{{ $faq['answer'] }}</div></div>
+                                </div>
+                            </li>
+                        @endforeach
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <script type="application/ld+json">@json(['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => $faqEntities], JSON_UNESCAPED_SLASHES)</script>
+    @endif
 
     <section class="about-final-cta-section section-padding" aria-labelledby="service-final-cta-title">
         <div class="container">

@@ -77,6 +77,11 @@
             'delay' => '.7s',
         ],
     ];
+    $faqs = [
+        ['question' => 'What does technology consulting involve?', 'answer' => 'Technology consulting helps organizations understand their challenges, evaluate opportunities and define a practical technology direction aligned with business priorities and available resources.'],
+        ['question' => 'When should a business consider digital transformation?', 'answer' => 'Digital transformation can be useful when existing systems, processes or customer experiences make it harder to operate efficiently, serve users well or support future growth.'],
+        ['question' => 'Does Clicks provide implementation support after strategy?', 'answer' => 'Where agreed for a project, Clicks can support the transition from strategy into design, development, integration, delivery and continuous improvement.'],
+    ];
 @endphp
 
 <x-app-layout
@@ -94,6 +99,7 @@
         section-description="We work with your team to understand challenges, identify opportunities and define the right technology direction for your organization."
         :capabilities="$capabilities"
         :industries="$industries"
+        :faqs="$faqs"
         cta-eyebrow="READY TO MOVE FORWARD WITH CLARITY?"
         cta-title="Let’s Design Your Next Digital Move."
         cta-description="Talk to Clicks Technology Limited about a practical technology strategy built around your organization’s goals."

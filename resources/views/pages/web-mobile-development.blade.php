@@ -77,6 +77,11 @@
             'delay' => '.7s',
         ],
     ];
+    $faqs = [
+        ['question' => 'Does Clicks build both websites and mobile applications?', 'answer' => 'Yes. We build responsive websites, business web applications and mobile applications designed around your users, devices, workflows and business goals.'],
+        ['question' => 'Can you improve an existing website or mobile app?', 'answer' => 'Yes. We can review an existing digital product and help improve its structure, usability, performance, responsiveness, features or overall user experience.'],
+        ['question' => 'What makes a website or app ready for growth?', 'answer' => 'A growth-ready product combines clear user experience, responsive design, maintainable architecture, secure integrations, reliable performance and a structure that can evolve as requirements change.'],
+    ];
 @endphp
 
 <x-app-layout
@@ -94,6 +99,7 @@
         section-description="From responsive websites to mobile applications, we build intuitive and reliable products that are easy to use, maintain and scale."
         :capabilities="$capabilities"
         :industries="$industries"
+        :faqs="$faqs"
         cta-eyebrow="READY TO BUILD YOUR DIGITAL EXPERIENCE?"
         cta-title="Let’s Create Something People Love to Use."
         cta-description="Talk to Clicks Technology Limited about a responsive website or mobile application built around your users and business goals."
